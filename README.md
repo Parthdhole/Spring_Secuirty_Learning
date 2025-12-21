@@ -10,4 +10,5 @@
               1)use conficlass
               2)enaableSpreingsecuirty
               3)add the multipal beans
-              4)add the method thta conatint in filter in this calass 
+              4)add the method thta conatint in filter in this calass  
+              
